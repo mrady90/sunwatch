@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prism – Software Development &amp; Innovation</title>
+<meta name="description" content="Prism is an Egyptian software company that designs and builds apps, including Sun Watch for Wear OS and Apple Watch.">
+<link rel="icon" href="favicon.png">
+<style>
+:root{--bg:#05070f;--panel:#0d1424;--line:#24324f;--gold:#f0a54a;--sand:#f1d9b8;--text:#e8edf7;--mute:#9aa7c0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1200px 600px at 50% -10%,#10213f 0,var(--bg) 60%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+a{color:var(--gold)}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+header{padding:20px 0;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header img{height:54px;display:block}
+nav a{color:var(--mute);text-decoration:none;margin-left:20px;font-size:15px}
+nav a:hover{color:var(--sand)}
+.hero{text-align:center;padding:72px 0 56px}
+.hero img{width:min(300px,70vw);border-radius:18px}
+h1{font-size:clamp(30px,5vw,46px);color:var(--sand);margin:26px 0 10px;letter-spacing:.5px}
+.hero p{color:var(--mute);max-width:620px;margin:0 auto;font-size:18px}
+section{padding:44px 0}
+h2{font-size:28px;color:var(--sand);margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:24px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:center}
+.card h3{font-size:24px;color:var(--gold);margin-bottom:8px}
+.card ul{margin:12px 0 16px 20px;color:var(--text)}
+.card li{margin:4px 0}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:14px}
+.shots{display:flex;gap:12px}
+.shots img{width:50%;border-radius:50%;border:1px solid var(--line);display:block}
+.banner{width:100%;border-radius:12px;margin-bottom:16px;display:block}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.grid b{color:var(--gold);display:block;margin-bottom:6px}
+.contact{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;text-align:center}
+.contact p{margin:6px 0;color:var(--mute)}
+.contact a{font-size:20px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:14px;text-align:center}
+@media(max-width:760px){.card{grid-template-columns:1fr}.grid{grid-template-columns:1fr}nav a{margin-left:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="prism-logo.png" alt="Prism – Software Development and Innovation">
+  <nav><a href="#apps">Apps</a><a href="#about">About</a><a href="#contact">Contact</a><a href="privacy-policy.html">Privacy</a></nav>
+</div></header>
+
+<main>
+<div class="hero wrap">
+  <img src="prism-logo.png" alt="Prism logo">
+  <h1>Prism</h1>
+  <p>Software development &amp; innovation. We design and build apps, from first sketch to the app stores.</p>
+</div>
+
+<section id="apps"><div class="wrap">
+  <h2>Our apps</h2>
+  <p class="sub">Made in Egypt, built with care for the details.</p>
+  <div class="card">
+    <div>
+      <img class="banner" src="sunwatch-banner.png" alt="Sun Watch for smartwatches">
+      <h3>Sun Watch</h3>
+      <span class="badge">Coming soon – Wear OS &amp; Apple Watch</span>
+      <ul>
+        <li>An astronomy watch face with a live sun and cone dial</li>
+        <li>A second face, Conjunction, with the real Moon phase and nearby planets</li>
+        <li>Sunrise and sunset for your country, with no account and no tracking</li>
+      </ul>
+      <p><a href="privacy-policy.html">Privacy policy</a></p>
+    </div>
+    <div class="shots">
+      <img src="sunwatch.png" alt="Sun Watch face">
+      <img src="conjunction.png" alt="Conjunction face">
+    </div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>What we do</h2>
+  <p class="sub">Prism is a software company based in Giza, Egypt.</p>
+  <div class="grid">
+    <div><b>Apps</b>Mobile and wearable apps for Android, Wear OS, iPhone and Apple Watch.</div>
+    <div><b>Design</b>Clear interfaces and careful animation, designed together with the code.</div>
+    <div><b>Privacy first</b>Our apps keep your data on your device. No ads, no hidden tracking.</div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact">
+    <h2>Contact</h2>
+    <p>Questions, support or ideas? Write to us.</p>
+    <p><a href="mailto:mready3090@gmail.com">mready3090@gmail.com</a></p>
+    <p>Giza, Egypt</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Prism. All rights reserved. · <a href="privacy-policy.html">Privacy policy</a></div></footer>
+</body>
+</html>
